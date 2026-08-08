@@ -57,4 +57,4 @@
 ## Testing & delivery
 - [x] Vitest specs for fusion engine, phrase detection, and tRPC procedures
 - [x] Final visual verification via screenshots, refine animations
-- [x] Checkpoint saved and delivered to user
+- [x] Checkpoint saved and delivered to the user
